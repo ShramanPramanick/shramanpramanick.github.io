@@ -292,6 +292,8 @@ a:hover {
 
 .pub-authors strong {
   color: #111;
+  font-weight: inherit;
+  text-decoration: underline;
 }
 
 .pub-venue {
