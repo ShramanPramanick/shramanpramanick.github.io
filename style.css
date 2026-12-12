@@ -211,6 +211,11 @@ a:hover {
 }
 
 /* ===== Publications ===== */
+.pub-note {
+  font-size: 14px;
+  color: #333;
+}
+
 .pub-year-heading {
   font-size: 16pt;
   font-weight: 700;
