@@ -369,6 +369,11 @@ a:hover {
   color: #111;
 }
 
+.date-label {
+  font-style: italic;
+  color: #111;
+}
+
 /* ===== Mentoring Section ===== */
 .mentoring-list {
   max-height: 160px;
